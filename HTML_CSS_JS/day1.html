@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .classSelector {
+            /* background-color: red; */
+        }
+
+        /* Id selector */
+        #elementSelector {
+            /* background-color: green; */
+        }
+
+        /* Element Selector */
+        h3 { 
+            font-style: italic;
+        }
+
+
+        #descendantSelector span {
+            color: teal;
+            font-weight: bold;
+        }
+
+        #childSelector > p {
+            color: orange;
+            font-size: 10px;
+        }
+
+        #testing {
+            color: red;
+        }
+
+        #adjacentSiblingSelector + p {
+            color: green;
+            font-size: 10px;
+        }
+
+        #generalSiblingSelector ~ p {
+            color: red;
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS SELECTORS</h1>
+    <h2>Learning css selectors</h2>
+    <article style="background-image: url('https://media.tenor.com/uWgoUEQlby4AAAAM/volcano-volc%C3%A1n.gif'); background-size: cover; background-position: center;">
+        <section>
+            <h3>Universal Selector</h3>
+            <p>Universal selector is denoted by * and it is used to select all the elements in the HTML document</p>
+        </section>
+        <hr/>
+        <section class="classSelector">
+            <h3>Class Selector</h3>
+            <p>Class selector is denoted by . and it is used to select elements with a specific class</p>
+        </section>
+        <hr/>
+        <section id="elementSelector">
+            <h3>ID Selector</h3>
+            <p>ID selector is denoted by # and it is used to select elements with a specific id</p>
+        </section>
+        <hr/>
+        <section id="descendantSelector">
+            <h3>Descendant Selector</h3>
+            <span>Learning</span>
+            <p>Descendant selector is denoted by space and it is used to select elements that are descendants of a specific element</p>
+            <p>
+                <span>By: </span>
+                <p>Masai School</p>
+            </p>
+        </section>
+        <hr/>
+        <section id="childSelector">
+            <h3>Child Selector</h3>
+            <p>Child selector is denoted by > and it is used to select elements that are children of a specific element</p>
+            <li>
+                <p id="testing">Testing</p>
+            </li>
+        </section>
+        <hr/>
+        <section>
+            <h3 id="adjacentSiblingSelector">Adjacent sibling selector</h3>
+            <p>Adjacent sibling selector is denoted by + and it is used to select elements that are adjacent siblings of a specific element</p>
+        </section>
+        <section>
+            <h3 id="generalSiblingSelector">General sibling selector</h3>
+            <p>General sibling selector is denoted by ~ and it is used to select elements that are general siblings of a specific element</p>
+        </section>
+        <section>
+            <audio src=""></audio>
+        </section>
+    </article>
+    <div>
+        <!-- <h3>My grocery list</h3> -->
+        <ol>
+            <li>Apples</li>
+            <li>Oranges</li>
+            <li>Mangoes</li>
+        </ol>
+    </div>
+</body>
+</html>

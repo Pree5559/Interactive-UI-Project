@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Zone Modal</title>
+</head>
+<body>
+
+<div id="overlay" style="background: rgba(0,0,0,0.5); padding: 50px; position: fixed; top:0; left:0; right:0; bottom:0;">
+  <div id="modal" style="background: white; padding: 20px; width: 200px; margin: auto;">
+    Don't close me when clicked!
+  </div>
+</div>
+
+<script>
+  const overlay = document.getElementById("overlay");
+  const modal = document.getElementById("modal");
+
+  // Close modal when clicking overlay background
+  overlay.addEventListener("click", function() {
+    overlay.style.display = "none";
+  });
+
+  // Prevent click inside modal from closing it
+  modal.addEventListener("click", function(e) {
+    e.stopPropagation(); // stops bubbling to overlay
+  });
+</script>
+
+</body>
+</html>

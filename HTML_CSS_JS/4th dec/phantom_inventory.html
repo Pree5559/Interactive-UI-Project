@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phantom Inventory</title>
+</head>
+<body>
+
+  <h2>Game Inventory</h2>
+  <ul id="inventory"></ul>
+
+  <script>
+    const data = '[{"id":1, "item":"Sword"}, {"id":2, "item":"Potion"}]';
+
+    // Parse JSON string
+    const items = JSON.parse(data);
+
+    const ul = document.getElementById("inventory");
+
+    // Create <li> elements for each item
+    items.forEach(obj => {
+      const li = document.createElement("li");
+      li.textContent = obj.item;
+      li.dataset.id = obj.id; // optional
+      ul.appendChild(li);
+    });
+
+    // EVENT DELEGATION
+    ul.addEventListener("click", function(e) {
+      if (e.target.tagName === "LI") {
+        console.log("Item clicked:", e.target.textContent);
+      }
+    });
+  </script>
+
+</body>
+</html>

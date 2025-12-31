@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Highlight Paragraph</title>
+
+  <style>
+    p {
+      padding: 10px;
+      border: 1px solid #ccc;
+      width: fit-content;
+      margin-bottom: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+  <p>single clicking highlights them with red color</p>
+  <p>double clicking highlights them with green color</p>
+  <p>triple removes the highlights</p>
+
+  <script>
+    document.querySelectorAll("p").forEach(p => {
+      p.addEventListener("click", (event) => {
+        const clicks = event.detail;
+
+        if (clicks === 1) {
+          p.style.backgroundColor = "red";       // single click
+        } else if (clicks === 2) {
+          p.style.backgroundColor = "green";     // double click
+        } else if (clicks === 3) {
+          p.style.backgroundColor = "";          // triple click -> remove
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
+
+
+  

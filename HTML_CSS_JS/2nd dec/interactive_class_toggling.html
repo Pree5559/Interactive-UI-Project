@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      #content-box {
+        width: 200px;
+        height: 100px;
+        border: 1px solid black;
+        padding: 20px;
+        margin-top: 20px;
+      }
+      /* The class you need to toggle */
+      .highlight {
+        background-color: yellow;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="btn">Toggle Highlight</button>
+    <div id="content-box">This is some content.</div>
+
+    <script>
+      // --- YOUR JAVASCRIPT CODE HERE ---
+      const button = document.getElementById("btn");
+      const contentBox = document.getElementById("content-box");
+
+      button.addEventListener("click", function () {
+        contentBox.classList.toggle("highlight");
+      });
+    </script>
+  </body>
+</html>
